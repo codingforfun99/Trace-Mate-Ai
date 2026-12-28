@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+findit/node_modules/
+findit/backend_findit/node_modules/
+
+# Python
+.venv/
+venv/
+myenv/
+__pycache__/
+*.py[cod]
+
+# NLTK / ML caches (download on deploy)
+**/nltk_data/
+
+# Expo / React Native
+.expo/
+dist/
+web-build/
+.metro-health-check*
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+findit/backend_findit/.env
+
+# OS & editors
+.DS_Store
+*.pem
+Thumbs.db
+
+# Debug logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Native builds (optional noise)
+findit/android/app/build/
+findit/android/.gradle/
+findit/ios/Pods/
+findit/ios/build/
